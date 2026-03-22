@@ -2,6 +2,8 @@
 
 An Unreal Engine plugin for inspecting and injecting Enhanced Input actions at runtime. Built on [SlateIM](https://github.com/mekd/SlateIM).
 
+![MekInputInspector](Resources/example.png)
+
 ## Features
 
 ### Actions Window
