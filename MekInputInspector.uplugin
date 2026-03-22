@@ -1,0 +1,39 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Mek Input Inspector",
+	"Description": "SlateIM-based Enhanced Input debugger with actions table and visual gamepad overlay",
+	"Category": "Debugging",
+	"CreatedBy": "Mek",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "MekInputInspector",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"AdditionalDependencies": [
+				"Engine",
+				"SlateIM"
+			]
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "SlateIM",
+			"Enabled": true,
+			"Description": "Unreal Slate IM"
+		},
+		{
+			"Name": "EnhancedInput",
+			"Enabled": true,
+			"Description": "Enhanced Input System"
+		}
+	]
+}
