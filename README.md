@@ -1,6 +1,6 @@
 # Mek Input Inspector
 
-An Unreal Engine plugin for inspecting and injecting Enhanced Input actions at runtime. Built on [SlateIM].
+An Unreal Engine plugin for inspecting and injecting Enhanced Input actions at runtime. Built on [SlateIM](https://dev.epicgames.com/documentation/en-us/unreal-engine/API/PluginIndex/SlateIM).
 
 ![MekInputInspector](Resources/example.png)
 
@@ -48,7 +48,7 @@ Configurable in **Project Settings > Plugins > Mek Input Inspector**, or in `Def
 ## Requirements
 
 - Unreal Engine 5.x
-- [SlateIM] plugin
+- [SlateIM](https://dev.epicgames.com/documentation/en-us/unreal-engine/API/PluginIndex/SlateIM) plugin
 - Enhanced Input plugin (included with UE5)
 
 ## Installation
